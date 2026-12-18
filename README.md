@@ -189,11 +189,8 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
-* [@VeckoTheGecko](https://github.com/VeckoTheGecko/)
+* [@ShaivanBhagat](https://github.com/ShaivanBhagat/)
 * [@ammedd](https://github.com/ammedd/)
 * [@erikvansebille](https://github.com/erikvansebille/)
 * [@j-atkins](https://github.com/j-atkins/)
-
-
-<!-- dummy commit to enable rerendering -->
 

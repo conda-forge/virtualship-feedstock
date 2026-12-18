@@ -1,6 +1,6 @@
 {% set python_min = "3.11" %}
 {% set name = "virtualship" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/virtualship-{{ version }}.tar.gz
-  sha256: 316da163015c3e561fc595ae99c18aeb14993ab35517c0281453a2e186fedefe
+  sha256: 0060186184faddffe1dd1ae68cf3e50888b2cf45ae545a8f1308d8d8d8b62a94
 
 build:
   entry_points:
